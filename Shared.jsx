@@ -4,7 +4,7 @@ function Header({ page, onNav }) {
     display:'flex', alignItems:'center', justifyContent:'space-between', padding:'16px 48px',
     background:'var(--surface-page)', borderBottom:'1px solid var(--border-default)', position:'sticky', top:0, zIndex:10,
   } },
-    React.createElement('img', { src:'../../assets/logo.png', style:{ height:80, cursor:'pointer' }, onClick:()=>onNav('home') }),
+    React.createElement('img', { src:'logo.png', style:{ height:80, cursor:'pointer' }, onClick:()=>onNav('home') }),
     React.createElement('nav', { style:{ display:'flex', gap:36 } },
       links.map(([key,label]) => React.createElement('span', {
         key, onClick:()=>onNav(key),
@@ -23,7 +23,7 @@ function Footer() {
     display:'flex', justifyContent:'space-between', alignItems:'flex-start', fontFamily:'var(--font-sans)',
   } },
     React.createElement('div', {},
-      React.createElement('img', { src:'../../assets/logo.png', style:{ height:72, marginBottom:8 } }),
+      React.createElement('img', { src:'logo.png', style:{ height:72, marginBottom:8 } }),
       React.createElement('div', { style:{ fontSize:'0.8125rem', color:'var(--text-muted)' } }, '合同会社 Lien\'S')
     ),
     React.createElement('div', { style:{ fontSize:'0.8125rem', color:'var(--text-muted)' } }, '© 2026 Lien\'S LLC. All rights reserved.')
