@@ -54,11 +54,11 @@
   /* Generic section side padding — was 48px, too tight on narrow screens */
   #root section { padding-left: 20px !important; padding-right: 20px !important; }
 
-  /* Home hero heading: smaller size + natural word breaks */
+  /* Home hero heading: single line on mobile, font scales to fit width */
   .hero-title {
-    font-size: 2rem !important;
-    word-break: keep-all !important;
-    overflow-wrap: break-word !important;
+    font-size: clamp(1.375rem, 6vw, 2rem) !important;
+    white-space: nowrap !important;
+    max-width: 100% !important;
   }
 
   /* "ご利用の流れ" cards: stack vertically instead of squeezing 3 columns */
