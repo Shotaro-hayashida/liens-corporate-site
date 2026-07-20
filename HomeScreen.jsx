@@ -8,7 +8,7 @@ function HomeScreen({ onNav }) {
   return React.createElement('div', {},
     React.createElement('section', { style:{ padding:'96px 48px 80px', textAlign:'center', background:'var(--surface-page)' } },
       React.createElement(Badge, { tone:'terracotta' }, '経営者向け紹介サービス'),
-      React.createElement('h1', { style:{ fontFamily:'var(--font-serif)', fontSize:'var(--text-display)', color:'var(--text-heading)', lineHeight:'var(--leading-display)', margin:'24px auto 16px', maxWidth:720, letterSpacing:'var(--tracking-heading)' } }, '縁をつなぐ、経営の力に。'),
+      React.createElement('h1', { className:'hero-title', style:{ fontFamily:'var(--font-serif)', fontSize:'var(--text-display)', color:'var(--text-heading)', lineHeight:'var(--leading-display)', margin:'24px auto 16px', maxWidth:720, letterSpacing:'var(--tracking-heading)' } }, '縁をつなぐ、経営の力に。'),
       React.createElement('p', { style:{ fontFamily:'var(--font-sans)', fontSize:'var(--text-body-lg)', color:'var(--text-body)', maxWidth:560, margin:'0 auto 32px', lineHeight:'var(--leading-body)' } }, '「Lien」は、経営者同士を紹介・マッチングする紹介サービスです。誠実な紹介を通じて、事業に本当に必要なご縁をおつなぎします。'),
       React.createElement('div', { style:{ display:'flex', gap:16, justifyContent:'center' } },
         React.createElement(Button, { variant:'primary', size:'lg', onClick:()=>onNav('service') }, 'Lienについて詳しく')
@@ -16,7 +16,7 @@ function HomeScreen({ onNav }) {
     ),
     React.createElement('section', { style:{ padding:'80px 48px', background:'var(--surface-page-alt)' } },
       React.createElement('h2', { style:{ fontFamily:'var(--font-serif)', fontSize:'var(--text-h2)', color:'var(--text-heading)', textAlign:'center', marginBottom:48 } }, 'ご利用の流れ'),
-      React.createElement('div', { style:{ display:'flex', gap:32, maxWidth:1120, margin:'0 auto' } },
+      React.createElement('div', { className:'flow-steps', style:{ display:'flex', gap:32, maxWidth:1120, margin:'0 auto' } },
         steps.map(([n,t,d]) => React.createElement(Card, { key:n, elevated:true, style:{ flex:1 } },
           React.createElement('div', { style:{ fontFamily:'var(--font-serif)', fontSize:'1.5rem', color:'var(--color-blue-600)', marginBottom:8 } }, n),
           React.createElement('div', { style:{ fontFamily:'var(--font-sans)', fontWeight:'var(--weight-medium)', color:'var(--text-heading)', marginBottom:8, fontSize:'1.0625rem' } }, t),
