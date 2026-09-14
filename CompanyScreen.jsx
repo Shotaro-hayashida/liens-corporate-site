@@ -2,7 +2,7 @@ function CompanyScreen({ onNav }) {
   const { Card, Badge } = window.LienDesignSystem_caf7e1;
   const rows = [
     ['会社名','合同会社Lien\'S'],
-    ['代表者','代表　林田 翔太郎（齊藤一誠）'],
+    ['代表者','代表　林田 翔太郎（共同代表　齊藤一誠）'],
     ['事業内容','経営者同士の紹介・マッチングサービス「Lien」の企画・運営'],
     ['設立','2023年'],
     ['資本金','1,000,000円'],
